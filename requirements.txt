@@ -1,0 +1,8 @@
+# Analysis and inference dependencies. Install a CUDA-compatible torch build for GPU runs.
+rapidfuzz
+pillow
+matplotlib
+torch
+transformers
+huggingface-hub
+docling-core
